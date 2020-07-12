@@ -1,5 +1,8 @@
 A simple LWC to display a fixed set of Fields in a Component. 
 
+## Code
+[Display Fields](https://github.com/JodieM/BasicLWCs/tree/master/force-app/main/default/lwc/displayFields)
+
 ## Features
 
 * A simple Card layout
