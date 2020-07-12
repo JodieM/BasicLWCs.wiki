@@ -20,6 +20,7 @@ A simple LWC to display a fixed set of Fields in a Component.
 * Hard-coded to Account
 * Only the fixed fields that are hard coded into the Component
 * Not particularly useful
+* LWC does not look like the RRC with the same fields. See [my post detailing the differences](https://tddprojects.atlassian.net/wiki/x/twAfQg)
 
 ## Non-Code Alternatives
 
